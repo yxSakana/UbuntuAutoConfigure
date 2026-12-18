@@ -1,5 +1,23 @@
 #!/bin/bash
 
+###
+# 会安装:
+# - zsh
+# - oh-my-zsh
+# - zsh 插件 (zsh-syntax-highlighting, zsh-autosuggestions)
+# - nvim
+# - lsd
+# - starship
+# - bat
+# - btop
+# - docker
+# - tabby
+# - clangd
+# - brew
+# - fzf
+# - zoxide
+###
+
 set -e
 
 . script/lib/log.sh
@@ -29,11 +47,12 @@ log_info "zsh plugin: 'highlighting' 'autosuggestions' is compile!"
 cp ./profile/.alias_profile ${HOME}/.config/
 echo 'export PATH=${HOME}/.local/bin${PATH:+:${PATH}}' >> ${HOME}/.config/.skn_profile
 echo '# proxy' >> ${HOME}/.config/.skn_profile
-echo 'export PROXY_ADDRESS="127.0.0.1:7897"' >> ${HOME}/.config/.skn_profile
+echo 'export PROXY_ADDRESS="http:127.0.0.1:7897"' >> ${HOME}/.config/.skn_profile
 echo 'export https_proxy=${PROXY_ADDRESS}' >> ${HOME}/.config/.skn_profile
 echo 'export http_proxy=${PROXY_ADDRESS}' >> ${HOME}/.config/.skn_profile
 echo 'export HTTP_PROXY=${PROXY_ADDRESS}' >> ${HOME}/.config/.skn_profile
 echo 'export HTTPS_PROXY=${PROXY_ADDRESS}' >> ${HOME}/.config/.skn_profile
+echo ''
 echo "source ${HOME}/.config/.skn_profile" >> ${HOME}/.zshrc
 echo "source ${HOME}/.config/.alias_profile" >> ${HOME}/.zshrc
 

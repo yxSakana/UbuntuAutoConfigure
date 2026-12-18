@@ -2,6 +2,7 @@ alias cl="clear"
 alias vim="nvim"
 alias ls="lsd"
 alias cat="bat"
+alias cd="z"
 
 alias ec="nvim ~/.config/.skn_profile"
 alias eca="nvim ~/config/.alias_profile"

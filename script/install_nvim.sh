@@ -10,6 +10,7 @@ pushd /tmp/neovim && make CMAKE_BUILD_TYPE=Release && sudo make install
 
 # lazy vim
 git clone https://github.com/LazyVim/starter ~/.config/nvim
+sudo apt install wl-clipboard -y
 
 popd
 log_info "neovim compile!"
